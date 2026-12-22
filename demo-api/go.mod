@@ -1,12 +1,8 @@
-module api-client
+module demo-api
 
 go 1.24.5
 
-require (
-	github.com/gin-gonic/gin v1.10.1
-	go.opentelemetry.io/otel v1.38.0
-	go.opentelemetry.io/otel/trace v1.38.0
-)
+require github.com/gin-gonic/gin v1.10.1
 
 require (
 	github.com/bytedance/sonic v1.11.6 // indirect
