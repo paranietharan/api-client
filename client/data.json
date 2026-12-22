@@ -1,0 +1,22 @@
+[
+  { "id": "101", "name": "Burger", "unit_price": 12.50 },
+  { "id": "102", "name": "Pizza", "unit_price": 15.00 },
+  { "id": "103", "name": "Pasta", "unit_price": 13.50 },
+  { "id": "104", "name": "Coke", "unit_price": 3.00 },
+  { "id": "105", "name": "Fries", "unit_price": 4.50 },
+  { "id": "106", "name": "Sandwich", "unit_price": 9.50 },
+  { "id": "107", "name": "Salad", "unit_price": 8.50 },
+  { "id": "108", "name": "Taco", "unit_price": 10.00 },
+  { "id": "109", "name": "Sushi", "unit_price": 18.00 },
+  { "id": "110", "name": "Steak", "unit_price": 26.00 },
+  { "id": "111", "name": "Chicken Wings", "unit_price": 11.50 },
+  { "id": "112", "name": "Ice Cream", "unit_price": 5.50 },
+  { "id": "113", "name": "Pancakes", "unit_price": 9.00 },
+  { "id": "114", "name": "Donut", "unit_price": 3.50 },
+  { "id": "115", "name": "Coffee", "unit_price": 4.00 },
+  { "id": "116", "name": "Tea", "unit_price": 3.50 },
+  { "id": "117", "name": "Smoothie", "unit_price": 6.50 },
+  { "id": "118", "name": "Hot Dog", "unit_price": 7.00 },
+  { "id": "119", "name": "Nachos", "unit_price": 8.00 },
+  { "id": "120", "name": "Juice", "unit_price": 4.50 }
+]

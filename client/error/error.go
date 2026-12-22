@@ -9,4 +9,6 @@ var (
 	ErrInternalAPICall = errors.New("internal server error with api call")
 	ErrBadRequest      = errors.New("bad request")
 	ErrProductEmpty    = errors.New("Product Empty")
+	ErrConflict        = errors.New("conflict")
+	ErrOrderNotClosed  = errors.New("order is not closed")
 )
